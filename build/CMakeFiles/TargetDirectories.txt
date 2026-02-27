@@ -1,0 +1,4 @@
+/Users/suren/git-projects/shared_shooting_game_c++/build/CMakeFiles/VoxelArena.dir
+/Users/suren/git-projects/shared_shooting_game_c++/build/CMakeFiles/VoxelArenaServer.dir
+/Users/suren/git-projects/shared_shooting_game_c++/build/CMakeFiles/edit_cache.dir
+/Users/suren/git-projects/shared_shooting_game_c++/build/CMakeFiles/rebuild_cache.dir
